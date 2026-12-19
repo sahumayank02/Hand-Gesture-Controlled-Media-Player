@@ -56,6 +56,8 @@ Hand-Gesture-Controlled-Media-Player/
     ├── 01_Demo Grid.png
   
 ```
+## 📸 Project Screenshots 
+[screenshots]/(Demo Grid.png)
 
 ## ⚙️ Installation and Setup
 
